@@ -170,7 +170,8 @@ jobs:
 
   release:
     name: Draft GitHub release
-    if: startsWith(github.ref, 'refs/tags/desktop-v')
+    # Publish whatever packages were built, even if one platform failed.
+    if: startsWith(github.ref, 'refs/tags/desktop-v') && !cancelled()
     needs: [linux, windows, macos]
     runs-on: ubuntu-latest
     permissions:
@@ -185,7 +186,14 @@ jobs:
         run: sha256sum * > SHA256SUMS.txt
       - uses: softprops/action-gh-release@v2
         with:
-          draft: true
+          name: DezKVM Desktop ${{ github.ref_name }}
+          prerelease: true
           files: artifacts/*
           body: |
-            Unsigned builds (no Apple notarisation, no Windows Authenticode). See desktop/README.md for first-launch instructions.
+            DezKVM Desktop preview build. Not yet validated on real KVM hardware (see desktop/docs/STATUS.md).
+
+            * macOS 11+ (Apple Silicon + Intel): `…-macos-universal.dmg` — ad-hoc signed, not notarised: right-click › Open on first launch, then allow Camera access.
+            * Linux x86_64 / ARM64: `.AppImage` or `.deb`.
+            * Windows x64 / ARM64: `…-setup.exe` or `…-portable.zip` (not Authenticode-signed; SmartScreen may warn).
+
+            Try without hardware: start with `--demo`. SHA-256 checksums: SHA256SUMS.txt.
