@@ -60,6 +60,7 @@ jobs:
         run: |
           cargo build --release --locked -p dezkvm-desktop
           scripts/e2e-demo.sh target/release/dezkvm-desktop
+          scripts/e2e-demo-relative.sh target/release/dezkvm-desktop
 
   # ---------------------------------------------------------------- builds
   linux:
