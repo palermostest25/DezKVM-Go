@@ -33,6 +33,15 @@ If you are looking for an IP-KVM solution, take a look at the [DezKVM](https://g
   - Extra gain (when remote volume is too loud / quiet)
   - Support both 9600 & 115200 configuration of CH9329
   
+## DezKVM Desktop (native app)
+
+The [`desktop/`](desktop/) directory contains **DezKVM Desktop**, a native,
+fully offline desktop client for Windows, macOS and Linux. It works with
+DezKVM-Go hardware and with generic USB HDMI capture cards plus CH9329 KVM
+cables. It needs no browser, web server or internet connection, and adds
+native pointer lock, OS-shortcut capture, automatic device detection and
+reconnection. See [desktop/README.md](desktop/README.md).
+
 ## Usage
 
 1. Insert the DezKVM-Go host side USB port into your laptop using a USB type-C cable (located on the white / black side, depends on your device casing color)
