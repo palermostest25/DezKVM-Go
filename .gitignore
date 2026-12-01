@@ -6,3 +6,5 @@ src/README.md
 /3D Models/OldVersions
 src/usbkvm.exe~
 src/usbkvm
+desktop/target/
+desktop/dist/
