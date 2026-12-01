@@ -47,7 +47,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y libasound2-dev libxkbcommon-dev libwayland-dev libclang-dev clang \
-            xvfb xdotool mesa-vulkan-drivers libvulkan1
+            xvfb xdotool mesa-vulkan-drivers libvulkan1 libxkbcommon-x11-0 libxcursor1 libxi6 libxrandr2
       - name: Format
         if: matrix.name == 'linux-x64'
         run: cargo fmt --all -- --check
