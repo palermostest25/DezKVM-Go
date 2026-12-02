@@ -1,4 +1,10 @@
-
+> [!WARNING]
+> **This is my old fork of DezKVM-Go. It is archived and no longer maintained.**
+>
+> * For the DezKVM-Go hardware and web app, use the original project:
+>   **[tobychui/DezKVM-Go](https://github.com/tobychui/DezKVM-Go)**.
+> * The native desktop KVM app that started in this fork is now its own project:
+>   **[TetherKVM](https://github.com/palermostest25/TetherKVM)**.
 
 ![](img/title.png)
 

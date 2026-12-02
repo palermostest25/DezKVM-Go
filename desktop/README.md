@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This app has moved to [TetherKVM](https://github.com/palermostest25/TetherKVM)**,
+> where it is developed and released. The copy below is the last version
+> developed in this fork and is no longer updated.
+
 # DezKVM Desktop
 
 A lightweight, fully offline desktop KVM client. Plug a USB HDMI capture card
